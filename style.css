@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    background: linear-gradient(to right, yellow, greenyellow, green, blue);
+    font-size: 1.25rem;
+    color: white;
+
+}
+
+button,input{
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-size: 1.25rem;
+    border-radius: 16px;
+}
+#resposta{
+    text-align: center;
+    color: white;
+    font-size: 1.25rem;
+    border-radius: 16px;
+}
